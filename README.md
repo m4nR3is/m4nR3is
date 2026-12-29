@@ -160,11 +160,35 @@ Up to three scenes play at once, and optical effects bend, split and frame the p
 
 ---
 
-### 🎸 RhythmTrainer
+### 🎹 Tonnetz – Chord Pad
 
-**Interactive rhythm training application.**
+<img src="./images/tonnetz-banner.jpg" width="100%" alt="Tonnetz: the app symbol next to a grid of triangular chords, with C held and its suggestions lit up">
 
-A music-focused application for practicing rhythm through interactive exercises.
+**A touch instrument for composing with harmony, on iPhone, iPad and Android.**
+
+The [Tonnetz](https://en.wikipedia.org/wiki/Tonnetz) maps notes so that neighbouring chords share tones. Here, that map becomes a playable surface: touch a shape to hear the chord, slide to the next one, or add a finger to fuse them.
+
+*In development.*
+
+#### Find the next chord
+
+<img src="./images/tonnetz-suggestions.png" width="100%" alt="G held on the landscape grid: C in lilac, B diminished and G minor in turquoise, C7 and F sharp 7 in pink">
+
+Hold a chord and the grid lights up where to go: turquoise stays close, pink adds tension, lilac resolves.
+
+#### Play, loop, improvise
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="./images/tonnetz-progression.webp" width="100%" alt="Animation: C, A minor, F and G played in turn, each with its own suggestions"><br><b>Progressions</b><br>Suggestions change with every chord.</td>
+    <td width="33%" valign="top"><img src="./images/tonnetz-patterns.png" width="100%" alt="Step editor open above the grid while C major 7 is held"><br><b>Patterns</b><br>An arpeggiator with a step editor.</td>
+    <td width="33%" valign="top"><img src="./images/tonnetz-keyboard.png" width="100%" alt="Melody keyboard under the grid while G7 is held"><br><b>Melody</b><br>A keyboard that follows the chord.</td>
+  </tr>
+</table>
+
+Four scales, triads and seventh chords, built-in sounds, and MIDI to your music software over USB, Bluetooth or Wi-Fi.
+
+**Built with** Swift · SwiftUI · Core MIDI · AVAudioEngine on iOS, native Java on Android
 
 ---
 
