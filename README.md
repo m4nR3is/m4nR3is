@@ -95,29 +95,68 @@ Zoom from the whole planet down to street level. 30 landmarks have their own sty
 
 ### 🎵 AudioGrafik 2.0
 
-<p>
-  <a href="https://www.audiografik.net/">
-    <img src="./images/audiografik-v2-fibonacci.jpg" width="49%" alt="AudioGrafik 2.0 — Fibonacci plants reacting to music">
-  </a>
-  <a href="https://www.audiografik.net/">
-    <img src="./images/audiografik-v2-rangoli.jpg" width="49%" alt="AudioGrafik 2.0 — Rangoli laser rays, arcs and geometric hatching">
-  </a>
-</p>
+<a href="https://www.audiografik.net/">
+  <img src="./images/audiografik-banner.jpg" width="100%" alt="AudioGrafik: a glowing generative jellyfish drifting in deep water">
+</a>
 
-<p>
-  <a href="https://www.audiografik.net/">
-    <img src="./images/audiografik-v2-architecture.jpg" width="49%" alt="AudioGrafik 2.0 — Generative architecture with the Comics effect">
-  </a>
-  <a href="https://www.audiografik.net/">
-    <img src="./images/audiografik-v2-lava.jpg" width="49%" alt="AudioGrafik 2.0 — Lava with Comics and curved glass effects">
-  </a>
-</p>
+**A real-time music visualizer that turns any track into a living, generative world.**
 
-**Real-time music visualizer for web, iPhone and iPad, built with WebGPU, WebGL2 and native UIKit controls on iOS.**
+24 scenes, 20 effects and 8 ways of mixing them respond to percussion, melody and musical tension. Play from the catalogue, an imported file or the microphone, and record the result as a video with sound.
 
-20 generative scenes and 20 combinable effects respond to percussion, melody and musical tension. Choose your visuals in the VJ workspace, or record them with sound from an imported audio file or microphone input.
+→ [**Explore AudioGrafik**](https://www.audiografik.net/) · [**Get it on iPhone and iPad**](https://apps.apple.com/app/id6744848476)
 
-→ [**Explore AudioGrafik**](https://www.audiografik.net/)
+#### The VJ workspace
+
+<a href="https://www.audiografik.net/">
+  <img src="./images/audiografik-vj-workspace.jpg" width="100%" alt="The VJ workspace: scene thumbnails on the left, the live jellyfish scene on the right, the player below">
+</a>
+
+Pick the scenes, effects and mixes you want. AudioGrafik conducts them with the music, then hides the controls.
+
+#### New scenes
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-photon-race.jpg" width="100%" alt="Glowing motorcycles leaving trails of light on a dark grid"><br><b>Photon Race</b><br>Procedural bikes that chase, dodge and collide.</td>
+    <td width="50%" valign="top"><img src="./images/audiografik-herbarium.jpg" width="100%" alt="Black ink plants growing on a pale background"><br><b>Herbarium</b><br>3D ink plants, grown from one of my own drawings.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-spectral-prism.jpg" width="100%" alt="Light beams refracting through a glass prism"><br><b>Spectral Prism</b><br>Beams of light refracted through glass.</td>
+    <td width="50%" valign="top"><img src="./images/audiografik-electric-filaments.jpg" width="100%" alt="Coloured electric filaments vibrating like strings"><br><b>Electric Filaments</b><br>Strings of current that vibrate with the sound.</td>
+  </tr>
+</table>
+
+#### Generative worlds
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-perspectives.jpg" width="100%" alt="Flight through a hand-drawn style city"><br><b>Perspectives</b></td>
+    <td width="50%" valign="top"><img src="./images/audiografik-chimeras.jpg" width="100%" alt="A dragon made of particles flying through space"><br><b>Chimeras</b></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-fibonacci.jpg" width="100%" alt="A dense canopy of green, blue and violet leaves"><br><b>Fibonacci</b></td>
+    <td width="50%" valign="top"><img src="./images/audiografik-rangoli.jpg" width="100%" alt="Rangoli laser rays, arcs and geometric hatching"><br><b>Rangoli</b></td>
+  </tr>
+</table>
+
+#### Mixed and transformed
+
+Up to three scenes play at once, and optical effects bend, split and frame the picture.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-mix-iridescent.jpg" width="100%" alt="A drawn city in iridescent colours, cut open by another scene"></td>
+    <td width="50%" valign="top"><img src="./images/audiografik-mix-erosion.jpg" width="100%" alt="A jellyfish scene pierced by fragments of a drawn city"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./images/audiografik-architecture.jpg" width="100%" alt="Generative architecture split into comic panels"></td>
+    <td width="50%" valign="top"><img src="./images/audiografik-lava.jpg" width="100%" alt="Lava seen through comic panels and curved glass"></td>
+  </tr>
+</table>
+
+**Built with** React · TypeScript · WebGPU / WGSL · WebGL2 · Web Audio · Capacitor · native UIKit controls on iOS
+
+<sub>Track shown in the player: “SUPERFRESH” by ELLA, feat. ХОЛОД.</sub>
 
 ---
 
